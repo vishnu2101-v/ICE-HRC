@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Hyderabad Real Estate Club — discover homes, plots, villas and commercial opportunities across Hyderabad.">
+<title>HRC — Hyderabad Real Estate Club</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e9eef1;--paper:#f5f7f8;--ink:#252d33;--muted:#68747c;--line:rgba(48,62,70,.14);--accent:#a77d4d;--deep:#26343d;--white:#fff;--shadow:0 24px 70px rgba(36,51,60,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input,select{font:inherit}img{display:block;max-width:100%}.wrap{width:min(1200px,calc(100% - 48px));margin:auto}.eyebrow{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);font-weight:700}.serif{font-family:"Playfair Display",serif;font-weight:500}.section{padding:110px 0;position:relative}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:42px}.section-head h2{font:500 clamp(38px,5vw,64px)/1.02 "Playfair Display",serif;letter-spacing:-.04em;margin:12px 0 0}.section-head p{max-width:390px;color:var(--muted);line-height:1.8;font-size:14px}.btn{display:inline-flex;align-items:center;gap:18px;padding:15px 21px;border:1px solid var(--deep);background:var(--deep);color:white;border-radius:3px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;transition:.3s;cursor:pointer}.btn:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-4px);box-shadow:0 12px 28px #26343d2b}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}.btn.ghost:hover{background:var(--deep);color:white}.float{animation:float 6s ease-in-out infinite}.float-slow{animation:float 9s ease-in-out infinite reverse}@keyframes float{0%,100%{transform:translate3d(0,0,0) rotate(-.3deg)}50%{transform:translate3d(0,-13px,0) rotate(.5deg)}}@keyframes drift{0%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-22px) rotate(2deg)}100%{transform:translateY(0) rotate(-2deg)}}@keyframes orbit{from{transform:rotate(0deg) translateX(8px) rotate(0deg)}to{transform:rotate(360deg) translateX(8px) rotate(-360deg)}}@keyframes reveal{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+/* Subtle floating motion for typography throughout the entire page. */
+:where(h1,h2,h3,h4,p,a,button,label,small,strong,b,span,li,.eyebrow,.price,.tag,.stat,.field,.footer-col){translate:0 0;animation:textFloat 7s ease-in-out infinite;animation-delay:var(--float-delay,0s)}
+h1,h2,h3,h4,p,
+.eyebrow,.stat,.property-info,
+.category,.footer-col {
+  animation: textFloat 8s ease-in-out infinite;
+}
+
+@keyframes textFloat {
+  0%,100% { translate: 0 0; }
+  50% { translate: 0 -4px; }
+}{--float-delay:-2.5s}
+:where(h1,h2,h3,h4,p,a,button,label,small,strong,b,span,li,.eyebrow,.price,.tag,.stat,.field,.footer-col):nth-child(3n){--float-delay:-4s}
+@keyframes textFloat{0%,100%{translate:0 0}50%{translate:0 -5px}}
+header{height:82px;display:flex;align-items:center;position:sticky;top:0;z-index:20;background:rgba(233,238,241,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px}.brand-mark{font:600 28px "Playfair Display",serif;letter-spacing:-.08em}.brand-mark span{color:var(--accent);font-size:16px;vertical-align:top}.brand-name{font:800 10px/1.35 Manrope,sans-serif;letter-spacing:.12em}.brand-name small{display:block;font-size:8px;letter-spacing:.22em;color:var(--muted);font-weight:600}.nav-links{display:flex;align-items:center;gap:27px}.nav-links a{font-size:11px;color:#526069;transition:.25s}.nav-links a:hover{color:var(--accent)}.nav-cta{font-size:10px;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--accent);padding:8px 0}.menu{display:none;background:none;border:0;font-size:25px}
+.hero{min-height:690px;display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:45px;padding:80px 0 95px;position:relative}.hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,#fff9,transparent 68%);top:5%;left:-18%;pointer-events:none}.hero-copy{position:relative;z-index:2}.hero h1{font:500 clamp(54px,7vw,94px)/.98 "Playfair Display",serif;letter-spacing:-.055em;margin:24px 0}.hero h1 em{color:var(--accent);font-weight:500}.hero-desc{max-width:460px;color:var(--muted);line-height:1.9;font-size:14px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 45px}.stats{display:flex;gap:42px}.stat strong{display:block;font:500 29px "Playfair Display",serif}.stat small{color:var(--muted);font-size:10px;letter-spacing:.05em}.hero-art{height:540px;position:relative}.hero-image{position:absolute;right:3%;top:2%;width:78%;height:88%;border-radius:48% 48% 4px 4px;overflow:hidden;box-shadow:var(--shadow);animation:drift 9s ease-in-out infinite}.hero-image img{width:100%;height:100%;object-fit:cover}.hero-image:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#14212a66,transparent 45%)}.image-note{position:absolute;bottom:27px;left:28px;color:white;z-index:2}.image-note small{font-size:9px;letter-spacing:.2em}.image-note h3{font:500 29px "Playfair Display",serif;margin:8px 0}.orbit-card{position:absolute;left:0;bottom:10%;width:180px;padding:19px;background:#f7f9f9ed;box-shadow:var(--shadow);z-index:3;animation:float 7s ease-in-out infinite}.orbit-card b{font:500 24px "Playfair Display",serif;display:block}.orbit-card span{font-size:9px;letter-spacing:.12em;color:var(--muted)}.orbit-ring{position:absolute;right:0;top:0;width:110px;height:110px;border:1px solid #a77d4d66;border-radius:50%;animation:orbit 18s linear infinite}.orbit-ring:after{content:"✦";position:absolute;top:0;left:48%;color:var(--accent)}
+.search-wrap{position:relative;margin-top:-30px;z-index:5}.search-panel{background:#f7f9fa;padding:26px;display:grid;grid-template-columns:repeat(3,1fr) auto;gap:20px;box-shadow:var(--shadow);border:1px solid #fff}.field label{display:block;font-size:9px;letter-spacing:.15em;color:var(--muted);text-transform:uppercase;margin-bottom:10px}.field select{width:100%;border:0;border-bottom:1px solid var(--line);background:transparent;padding:8px 0;color:var(--ink);outline:none}.search-panel .btn{align-self:end;justify-content:center}
+.property-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.property-card{background:#f6f8f9;border:1px solid #fff;box-shadow:0 12px 40px #26343d0a;transition:.35s;overflow:hidden}.property-card:hover{transform:translateY(-9px);box-shadow:var(--shadow)}.property-photo{height:235px;position:relative;overflow:hidden}.property-photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.property-card:hover img{transform:scale(1.07)}.tag{position:absolute;top:16px;left:16px;background:#eef2f2ed;padding:8px 11px;font-size:9px;letter-spacing:.12em;text-transform:uppercase}.property-info{padding:22px}.property-info .location{font-size:10px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}.property-info h3{font:500 25px "Playfair Display",serif;margin:9px 0}.property-info p{font-size:12px;color:var(--muted);line-height:1.7;min-height:42px}.property-meta{display:flex;gap:16px;flex-wrap:wrap;padding:13px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:10px;color:#56636b}.property-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:17px}.price{font:500 20px "Playfair Display",serif}.enquire{font-size:10px;text-transform:uppercase;letter-spacing:.1em;border-bottom:1px solid var(--accent);padding-bottom:4px}.disclaimer{font-size:11px;color:var(--muted);line-height:1.7;margin-top:22px}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.category{padding:30px 24px;background:#f6f8f9;border:1px solid #fff;min-height:175px;transition:.3s}.category:hover{transform:translateY(-7px);box-shadow:var(--shadow)}.category span{font:500 28px "Playfair Display",serif;color:var(--accent)}.category h3{font:500 23px "Playfair Display",serif;margin:24px 0 7px}.category p{font-size:11px;color:var(--muted);line-height:1.6}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-image{height:510px;position:relative}.about-image img{height:100%;width:84%;object-fit:cover;box-shadow:var(--shadow);border-radius:2px}.about-image:after{content:"HRC";position:absolute;right:0;bottom:28px;font:500 90px "Playfair Display",serif;color:#a77d4d55}.about-copy h2{font:500 clamp(38px,5vw,60px)/1.08 "Playfair Display",serif;letter-spacing:-.04em;margin:15px 0}.about-copy p{color:var(--muted);font-size:13px;line-height:1.9}.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:30px}.principles div{border-top:1px solid var(--accent);padding-top:13px}.principles b{font:500 17px "Playfair Display",serif}.principles small{display:block;color:var(--muted);font-size:10px;margin-top:7px}
+.locations{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.location-card{height:300px;position:relative;overflow:hidden;background:#cbd4d8}.location-card img{height:100%;width:100%;object-fit:cover;transition:.8s}.location-card:hover img{transform:scale(1.08)}.location-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101a22b8,transparent 70%)}.location-card div{position:absolute;z-index:2;bottom:23px;left:23px;color:white}.location-card small{font-size:9px;letter-spacing:.18em}.location-card h3{font:500 29px "Playfair Display",serif;margin:7px 0}
+.contact-band{background:var(--deep);color:white;padding:75px 0;position:relative;overflow:hidden}.contact-band:after{content:"HRC";position:absolute;right:-20px;top:-90px;font:500 270px "Playfair Display",serif;color:#ffffff0a}.contact-inner{display:flex;justify-content:space-between;align-items:center;gap:30px;position:relative;z-index:1}.contact-inner h2{font:500 clamp(36px,5vw,58px)/1.08 "Playfair Display",serif;margin:12px 0}.contact-inner p{color:#c4cdd1;font-size:13px}.contact-inner .btn{background:#e8eef0;color:var(--deep);border-color:#e8eef0}.contact-inner .btn:hover{background:var(--accent);color:white}
+.faq-list{max-width:850px;margin:auto}.faq{border-bottom:1px solid var(--line)}.faq button{width:100%;display:flex;justify-content:space-between;gap:20px;text-align:left;padding:22px 0;background:none;border:0;color:var(--ink);font:500 19px "Playfair Display",serif;cursor:pointer}.faq-answer{display:none;color:var(--muted);font-size:13px;line-height:1.8;padding:0 35px 22px 0}.faq.open .faq-answer{display:block}.faq button span{font:400 20px "DM Sans";color:var(--accent)}
+footer{background:#dfe6e9;padding:55px 0 24px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:35px;padding-bottom:40px}.footer-brand p{max-width:290px;color:var(--muted);font-size:12px;line-height:1.8}.footer-col b{font-size:10px;letter-spacing:.15em;text-transform:uppercase}.footer-col a,.footer-col p{display:block;font-size:11px;color:var(--muted);margin:13px 0}.footer-col a:hover{color:var(--accent)}.copyright{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:10px}
+.no-results{display:none;padding:30px;background:#f6f8f9;color:var(--muted);text-align:center;grid-column:1/-1}
+@media(max-width:900px){.nav-links{gap:14px}.hero{grid-template-columns:1fr 1fr}.hero-art{height:440px}.property-grid{grid-template-columns:repeat(2,1fr)}.search-panel{grid-template-columns:repeat(2,1fr)}.categories{grid-template-columns:repeat(2,1fr)}.about-grid{gap:35px}.footer-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.wrap{width:min(100% - 32px,1200px)}header{height:70px}.menu{display:block}.nav-links{display:none;position:absolute;top:70px;left:0;right:0;padding:22px 24px;background:#edf1f3;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.nav-links.show{display:flex}.nav-cta{display:none}.hero{display:block;padding:65px 0 75px}.hero h1{font-size:61px}.hero-art{height:420px;margin-top:35px}.hero-image{width:80%;height:90%}.stats{gap:22px}.stat strong{font-size:24px}.search-wrap{margin-top:-15px}.search-panel{grid-template-columns:1fr;padding:20px}.section{padding:75px 0}.section-head{display:block}.section-head p{margin-top:18px}.property-grid{grid-template-columns:1fr}.property-photo{height:245px}.categories{grid-template-columns:1fr 1fr}.category{padding:22px 16px;min-height:155px}.about-grid{grid-template-columns:1fr}.about-image{height:380px}.principles{gap:10px}.principles b{font-size:14px}.locations{grid-template-columns:1fr}.location-card{height:270px}.contact-inner{display:block}.contact-inner .btn{margin-top:15px}.footer-grid{grid-template-columns:1fr 1fr;gap:25px}.copyright{display:block;line-height:2.2}.orbit-card{width:150px}.section-head h2{font-size:43px}}
+
+/* ORGANIC FLOATING DESIGN */
+:root {
+  --organic-radius: 62% 38% 55% 45% / 45% 55% 45% 55%;
+}
+
+/* Remove standard square card appearance */
+.card,
+.property-card,
+.service-card,
+.location-card,
+.stat-card,
+.image-frame {
+  border-radius: var(--organic-radius) !important;
+  overflow: hidden;
+  transition:
+    border-radius 0.8s ease,
+    transform 0.8s ease;
+}
+
+/* Different organic shapes */
+.property-card:nth-child(2n) {
+  border-radius: 38% 62% 45% 55% / 55% 40% 60% 45% !important;
+}
+
+.property-card:nth-child(3n) {
+  border-radius: 55% 45% 35% 65% / 40% 60% 40% 60% !important;
+}
+
+.service-card:nth-child(2n) {
+  border-radius: 45% 55% 65% 35% / 60% 40% 55% 45% !important;
+}
+
+/* Floating motion */
+.property-card,
+.service-card,
+.location-card,
+.stat-card {
+  animation: organicFloat 8s ease-in-out infinite;
+}
+
+.property-card:nth-child(2n) {
+  animation-delay: -2s;
+}
+
+.property-card:nth-child(3n) {
+  animation-delay: -4s;
+}
+
+@keyframes organicFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(-1deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(1.5deg);
+  }
+}
+
+/* Organic image shapes */
+img {
+  transition: transform 1s ease;
+}
+
+.property-card:hover img,
+.location-card:hover img {
+  transform: scale(1.08) rotate(2deg);
+}
+
+/* Avoid rigid borders */
+.card,
+.property-card,
+.service-card,
+.location-card {
+  border: none !important;
+  box-shadow: 0 15px 45px rgba(40, 55, 65, 0.08);
+}
+
+/* Respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .property-card,
+  .service-card,
+  .location-card,
+  .stat-card {
+    animation: none !important;
+  }
+}
+
+/* ==========================================
+   HRC — ORGANIC FLOATING DESIGN SYSTEM
+   ========================================== */
+
+:root {
+  --shape-a: 62% 38% 55% 45% / 45% 55% 45% 55%;
+  --shape-b: 38% 62% 45% 55% / 55% 40% 60% 45%;
+  --shape-c: 55% 45% 35% 65% / 40% 60% 40% 60%;
+  --shape-d: 48% 52% 65% 35% / 60% 40% 55% 45%;
+}
+
+/* Remove rigid rectangular appearance */
+
+.property-card,
+.category,
+.location-card,
+.search-panel,
+.orbit-card,
+.principles div,
+.no-results {
+  border: none !important;
+  box-shadow: 0 20px 55px rgba(36,51,60,.09);
+}
+
+/* Organic property cards */
+
+.property-card {
+  border-radius: var(--shape-a) !important;
+  overflow: visible;
+  background: rgba(248,250,251,.85);
+  animation: organicFloat 9s ease-in-out infinite;
+  transition: border-radius .8s ease, box-shadow .5s ease;
+}
+
+.property-card:nth-child(3n+2) {
+  border-radius: var(--shape-b) !important;
+  animation-delay: -3s;
+}
+
+.property-card:nth-child(3n) {
+  border-radius: var(--shape-c) !important;
+  animation-delay: -5s;
+}
+
+.property-card:hover {
+  border-radius: var(--shape-d) !important;
+  box-shadow: 0 30px 70px rgba(36,51,60,.16);
+}
+
+/* Property images */
+
+.property-photo {
+  border-radius: 48% 52% 18% 82% / 35% 35% 65% 65%;
+  overflow: hidden;
+  margin: 8px;
+}
+
+.property-card:nth-child(2n) .property-photo {
+  border-radius: 25% 75% 45% 55% / 55% 30% 70% 45%;
+}
+
+.property-photo img {
+  transition: transform 1.2s ease;
+}
+
+.property-card:hover .property-photo img {
+  transform: scale(1.12) rotate(3deg);
+}
+
+/* Floating property information */
+
+.property-info {
+  padding: 24px;
+}
+
+/* Services and journey cards */
+
+.category {
+  border-radius: 58% 42% 48% 52% / 42% 58% 42% 58%;
+  background: rgba(248,250,251,.7);
+  animation: organicFloat 10s ease-in-out infinite;
+  transition: transform .5s ease, border-radius .7s ease;
+}
+
+.category:nth-child(2n) {
+  border-radius: 38% 62% 55% 45% / 55% 45% 55% 45%;
+  animation-delay: -3s;
+}
+
+.category:nth-child(3n) {
+  border-radius: 65% 35% 42% 58% / 45% 60% 40% 55%;
+  animation-delay: -5s;
+}
+
+.category:hover {
+  transform: translateY(-12px) rotate(2deg);
+}
+
+/* Location images — organic silhouettes */
+
+.location-card {
+  border-radius: 48% 52% 42% 58% / 38% 48% 52% 62%;
+  overflow: hidden;
+  animation: organicFloat 11s ease-in-out infinite;
+}
+
+.location-card:nth-child(2) {
+  border-radius: 35% 65% 55% 45% / 55% 35% 65% 45%;
+  animation-delay: -3s;
+}
+
+.location-card:nth-child(3) {
+  border-radius: 60% 40% 35% 65% / 40% 60% 40% 60%;
+  animation-delay: -5s;
+}
+
+/* Hero image — fluid shape */
+
+.hero-image {
+  border-radius: 48% 52% 42% 58% / 35% 45% 55% 65%;
+  animation: heroDrift 12s ease-in-out infinite;
+}
+
+@keyframes heroDrift {
+  0%,100% {
+    transform: translateY(0) rotate(-2deg);
+    border-radius: 48% 52% 42% 58% / 35% 45% 55% 65%;
+  }
+  50% {
+    transform: translateY(-18px) rotate(2deg);
+    border-radius: 60% 40% 55% 45% / 45% 60% 40% 55%;
+  }
+}
+
+/* About image */
+
+.about-image img {
+  border-radius: 45% 55% 35% 65% / 55% 40% 60% 45%;
+  animation: organicFloat 10s ease-in-out infinite;
+}
+
+/* Search panel */
+
+.search-panel {
+  border-radius: 35px 80px 35px 80px;
+  background: rgba(248,250,251,.8);
+  backdrop-filter: blur(18px);
+}
+
+/* Floating orbit note */
+
+.orbit-card {
+  border-radius: 30px 60px 30px 60px;
+  animation: organicFloat 7s ease-in-out infinite;
+}
+
+/* Organic contact section */
+
+.contact-band {
+  border-radius: 70px 0 70px 0;
+  margin: 30px 0;
+}
+
+/* Floating movement */
+
+@keyframes organicFloat {
+  0%,100% {
+    transform: translate3d(0,0,0) rotate(-1deg);
+  }
+  50% {
+    transform: translate3d(0,-15px,0) rotate(1.5deg);
+  }
+}
+
+/* Buttons become softer */
+
+.btn {
+  border-radius: 50px;
+  padding: 16px 26px;
+}
+
+.enquire {
+  border-radius: 30px;
+}
+
+/* Smooth organic reveal */
+
+.reveal {
+  transition:
+    opacity 1s ease,
+    transform 1s cubic-bezier(.2,.8,.2,1);
+}
+
+/* Mobile adjustments */
+
+@media(max-width:650px) {
+  .property-card,
+  .category {
+    border-radius: 35px 65px 35px 65px !important;
+  }
+
+  .property-photo {
+    border-radius: 45% 55% 25% 75%;
+  }
+
+  .location-card {
+    border-radius: 45% 55% 35% 65%;
+  }
+
+  .search-panel {
+    border-radius: 28px;
+  }
+
+  .contact-band {
+    border-radius: 40px 0;
+  }
+}
+
+/* Accessibility */
+
+@media(prefers-reduced-motion:reduce) {
+  .property-card,
+  .category,
+  .location-card,
+  .hero-image,
+  .about-image img,
+  .orbit-card {
+    animation: none !important;
+  }
+}
+
+/* =================================
+   HRC — LIVING ICE BACKGROUND
+================================= */
+
+body {
+  background: #e9eef1;
+  position: relative;
+  isolation: isolate;
+}
+
+/* Moving ambient light */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -30%;
+  z-index: -1;
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      ellipse at 20% 25%,
+      rgba(255,255,255,.95),
+      transparent 32%
+    ),
+    radial-gradient(
+      ellipse at 75% 30%,
+      rgba(190,210,220,.42),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 45% 80%,
+      rgba(255,255,255,.75),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 90% 85%,
+      rgba(167,125,77,.10),
+      transparent 28%
+    );
+
+  filter: blur(45px);
+  animation: iceLight 18s ease-in-out infinite alternate;
+}
+
+@keyframes iceLight {
+  0% {
+    transform: translate(-4%, -2%) scale(1);
+    opacity: .55;
+  }
+
+  50% {
+    transform: translate(4%, 3%) scale(1.12);
+    opacity: .95;
+  }
+
+  100% {
+    transform: translate(-2%, 5%) scale(1.05);
+    opacity: .65;
+  }
+}
+
+/* Soft moving light reflection */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255,255,255,.28) 42%,
+    transparent 58%
+  );
+
+  background-size: 250% 250%;
+  animation: lightReflection 16s ease-in-out infinite;
+}
+
+@keyframes lightReflection {
+  0%,100% {
+    background-position: 100% 0;
+    opacity: .2;
+  }
+
+  50% {
+    background-position: 0 100%;
+    opacity: .75;
+  }
+}
+
+/* =================================
+   NATURAL BROKEN BRANCH EDGES
+================================= */
+
+.property-card,
+.category,
+.location-card,
+.orbit-card,
+.search-panel {
+  position: relative;
+  isolation: isolate;
+}
+
+/* Irregular organic outline */
+.property-card::before,
+.category::before,
+.location-card::before,
+.orbit-card::before,
+.search-panel::before {
+  content: "";
+  position: absolute;
+  inset: -3px;
+
+  border: 1px solid rgba(167,125,77,.38);
+
+  border-radius: inherit;
+
+  filter: url(#branchEdge);
+
+  pointer-events: none;
+  z-index: 5;
+
+  opacity: .75;
+  transition: opacity .5s ease;
+}
+
+/* Delicate glowing branch edges on hover */
+.property-card:hover::before,
+.category:hover::before,
+.location-card:hover::before {
+  opacity: 1;
+  border-color: rgba(167,125,77,.8);
+}
+
+/* Natural edge on hero image */
+.hero-image {
+  filter: url(#branchEdge);
+}
+
+/* Organic floating glow */
+.property-card,
+.category,
+.location-card {
+  box-shadow:
+    0 15px 40px rgba(36,51,60,.06),
+    0 0 35px rgba(255,255,255,.35);
+}
+
+/* Keep images and text above background effects */
+main,
+header,
+footer {
+  position: relative;
+}
+
+/* =========================================
+   HRC — 3D INTERACTIVE TYPOGRAPHY
+========================================= */
+
+/* 3D perspective */
+body {
+  perspective: 1200px;
+}
+
+/* Text hover targets */
+h1, h2, h3, h4,
+p, span, a,
+.eyebrow,
+.stat,
+.property-info,
+.category,
+.location-card,
+footer {
+  transform-style: preserve-3d;
+  transition:
+    transform 0.45s cubic-bezier(.2,.8,.2,1),
+    text-shadow 0.45s ease;
+}
+
+/* Cursor hover — lift text into 3D */
+h1:hover, h2:hover, h3:hover, h4:hover,
+p:hover, span:hover,
+.eyebrow:hover,
+.stat:hover,
+.property-info:hover,
+.category:hover,
+.location-card:hover,
+footer a:hover {
+  transform: translateY(-7px) translateZ(28px) scale(1.045);
+  text-shadow:
+    0 5px 2px rgba(40,50,60,.08),
+    0 12px 22px rgba(40,50,60,.12);
+}
+
+/* =========================================
+   TEXT ENTER ANIMATION ON SCROLL
+========================================= */
+
+@keyframes textRiseZoom {
+  0% {
+    opacity: 0;
+    transform: translateY(45px) scale(.88);
+    filter: blur(5px);
+  }
+
+  65% {
+    opacity: 1;
+    transform: translateY(-5px) scale(1.025);
+    filter: blur(0);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+/* Sections animate when they enter the screen */
+main section.text-entered h1,
+main section.text-entered h2,
+main section.text-entered h3,
+main section.text-entered p,
+main section.text-entered .eyebrow,
+main section.text-entered .stat,
+main section.text-entered .category,
+main section.text-entered .location-card,
+main section.text-entered .property-info {
+  animation: textRiseZoom 1s cubic-bezier(.2,.8,.2,1) both;
+}
+
+/* Smaller base typography */
+body {
+  font-size: 14px;
+}
+
+/* Respect reduced-motion settings */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* Remove unwanted blank space below footer */
+html, body {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+footer {
+  margin-bottom: 0 !important;
+  padding-bottom: 20px !important;
+}
+/* REMOVE EXTRA SPACE BELOW FOOTER */
+
+html,
+body {
+  margin: 0 !important;
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+footer {
+  margin-bottom: 0 !important;
+  padding-bottom: 12px !important;
+}
+
+body > footer:last-of-type {
+  margin-bottom: 0 !important;
+}
+body > footer {
+  margin-bottom: 0 !important;
+}
+
+html, body {
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0"
+     style="position:absolute;visibility:hidden">
+  <filter id="branchEdge">
+    <feTurbulence
+      type="fractalNoise"
+      baseFrequency="0.035"
+      numOctaves="3"
+      seed="12"
+      result="noise"
+    />
+    <feDisplacementMap
+      in="SourceGraphic"
+      in2="noise"
+      scale="8"
+      xChannelSelector="R"
+      yChannelSelector="G"
+    />
+  </filter>
+</svg>
+
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="brand-mark">H<span>✦</span></span><span class="brand-name">HYDERABAD<small>REAL ESTATE CLUB</small></span></a>
+<button class="menu" id="menu" aria-label="Toggle navigation">☰</button>
+<nav class="nav-links" id="navLinks"><a href="#home">Home</a><a href="#properties">Explore properties</a><a href="#services">Services</a><a href="#about">About</a><a href="#locations">Locations</a></nav>
+<a class="nav-cta" href="https://wa.me/919642526425?text=Hello%20HRC%2C%20I%20want%20to%20list%20my%20property.">List your property ↗</a>
+</div></header>
+<main>
+<section class="wrap hero" id="home">
+<div class="hero-copy reveal">
+<div class="eyebrow">THE NEW ADDRESS OF REAL ESTATE</div>
+<h1>Find a place<br>worth calling <em>yours.</em></h1>
+<p class="hero-desc">A smarter way to discover exceptional properties across Hyderabad. Explore homes, unlock opportunities and make your next move with confidence.</p>
+<div class="hero-actions"><a class="btn" href="#properties">Explore properties ↗</a><a class="btn ghost" href="#locations">Discover Hyderabad →</a></div>
+<div class="stats"><div class="stat"><strong>500+</strong><small>Curated properties</small></div><div class="stat"><strong>25+</strong><small>Prime locations</small></div><div class="stat"><strong>1:1</strong><small>Personal guidance</small></div></div>
+</div>
+<div class="hero-art reveal"><div class="orbit-ring"></div><div class="hero-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1500&q=85" alt="Modern luxury residence with pool"><div class="image-note"><small>ARCHITECTURE / RESIDENCES</small><h3>Spaces that<br>inspire living.</h3></div></div></div>
+</section>
+<div class="wrap search-wrap reveal"><form class="search-panel" id="searchForm">
+<div class="field"><label for="purpose">I'm looking to</label><select id="purpose"><option value="all">Buy or rent</option><option value="Buy">Buy</option><option value="Rent">Rent</option></select></div>
+<div class="field"><label for="type">Property type</label><select id="type"><option value="all">Any property</option><option>Apartment</option><option>Villa</option><option>Open Plot</option><option>Commercial</option><option>Independent House</option></select></div>
+<div class="field"><label for="location">Preferred location</label><select id="location"><option value="all">All Hyderabad</option><option>Adibatla</option><option>Mansanpalle</option><option>Shankarpally</option><option>Shamshabad</option><option>Gachibowli</option><option>Kokapet</option><option>HITEC City</option><option>Kondapur</option><option>Tellapur</option><option>Financial District</option><option>South Hyderabad</option></select></div>
+<button class="btn" type="submit">Search ↗</button>
+</form></div>
+
+<section class="section" id="properties"><div class="wrap">
+<div class="section-head reveal"><div><div class="eyebrow">CURATED OPPORTUNITIES</div><h2>Handpicked properties<span style="color:var(--accent)">.</span></h2></div><p>Explore selected residential, commercial and land opportunities across Hyderabad. Connect with HRC for availability, documents and a site visit.</p></div>
+<div class="property-grid" id="propertyGrid">
+<article class="property-card reveal" data-type="Commercial" data-location="Adibatla"><div class="property-photo"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80" alt="Open commercial land"><span class="tag">Commercial land</span></div><div class="property-info"><div class="location">Adibatla Main Road</div><h3>Adibatla Commercial Land</h3><p>1 Acre commercial land with 100 ft road-facing frontage, near ORR Exit 12.</p><div class="property-meta"><span>1 Acre</span><span>100 ft road</span><span>ORR Exit 12</span></div><div class="property-bottom"><span class="price">Price on request</span><a class="enquire" href="https://wa.me/919642526425?text=Hello%20HRC%2C%20I%20am%20interested%20in%20Adibatla%20Commercial%20Land.">Enquire ↗</a></div></div></article>
+<article class="property-card reveal" data-type="Open Plot" data-location="Shankarpally"><div class="property-photo"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80" alt="Green open plot landscape"><span class="tag">Residential plots</span></div><div class="property-info"><div class="location">Shankarpally</div><h3>Shankarpally Open Plots</h3><p>Residential villa plots in a developing west Hyderabad growth corridor. Details on request.</p><div class="property-meta"><span>Villa plots</span><span>Residential</span><span>Details on request</span></div><div class="property-bottom"><span class="price">Price on request</span><a class="enquire" href="https://wa.me/919642526425?text=Hello%20HRC%2C%20please%20share%20Shankarpally%20Open%20Plots%20details.">Enquire ↗</a></div></div></article>
+<article class="property-card reveal" data-type="Open Plot" data-location="Mansanpalle"><div class="property-photo"><img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=900&q=80" alt="Villa plot landscape"><span class="tag">HMDA approved</span></div><div class="property-info"><div class="location">Mansanpalle</div><h3>Mansanpalle Gateway Project</h3><p>HMDA-approved villa plots near Pharma City. Contact HRC for project details and availability.</p><div class="property-meta"><span>Villa plots</span><span>HMDA approved</span><span>Near Pharma City</span></div><div class="property-bottom"><span class="price">Price on request</span><a class="enquire" href="https://wa.me/919642526425?text=Hello%20HRC%2C%20I%20want%20details%20about%20Mansanpalle%20Gateway%20Project.">Enquire ↗</a></div></div></article>
+<article class="property-card reveal" data-type="Apartment" data-location="Kokapet"><div class="property-photo"><img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80" alt="Contemporary apartment building"><span class="tag">Apartments</span></div><div class="property-info"><div class="location">Kokapet</div><h3>Next Kokapet Apartments</h3><p>Residential apartment opportunity in Kokapet. Configuration, pricing and availability on request.</p><div class="property-meta"><span>Residential</span><span>Kokapet</span><span>Details on request</span></div><div class="property-bottom"><span class="price">Price on request</span><a class="enquire" href="https://wa.me/919642526425?text=Hello%20HRC%2C%20please%20share%20Next%20Kokapet%20Apartments%20details.">Enquire ↗</a></div></div></article>
+<article class="property-card reveal" data-type="Apartment" data-location="Hyderabad"><div class="property-photo"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80" alt="Premium gated community apartment interior"><span class="tag">Ready / upcoming</span></div><div class="property-info"><div class="location">Hyderabad</div><h3>2 BHK Gated Community Flats</h3><p>1,100 SFT premium gated community flat, December handover. Up to 90% bank loan, subject to lender eligibility and approval.</p><div class="property-meta"><span>2 BHK</span><span>1,100 SFT</span><span>December handover</span></div><div class="property-bottom"><span class="price">₹60 Lakhs all-inclusive</span><a class="enquire" href="https://wa.me/919642526425?text=Hello%20HRC%2C%20I%20am%20interested%20in%202%20BHK%20Gated%20Community%20Flats.">Enquire ↗</a></div></div></article>
+<article class="property-card reveal" data-type="Villa" data-location="Shamshabad"><div class="property-photo"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Luxury villa with landscaped garden"><span class="tag">Luxury villas</span></div><div class="property-info"><div class="location">Shamshabad</div><h3>Luxury Villas in Shamshabad</h3><p>Premium residential villas in Shamshabad. Configuration and further details available on request.</p><div class="property-meta"><span>Premium villas</span><span>Residential</span><span>Configuration on request</span></div><div class="property-bottom"><span class="price">₹6 Cr</span><a class="enquire" href="https://wa.me/919642526425?text=Hello%20HRC%2C%20please%20share%20Luxury%20Villas%20in%20Shamshabad%20details.">Enquire ↗</a></div></div></article>
+<article class="property-card reveal" data-type="Open Plot" data-location="South Hyderabad"><div class="property-photo"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80" alt="Open land with distant hills"><span class="tag">Premium villa plots</span></div><div class="property-info"><div class="location">Bangalore Highway</div><h3>Bangalore Highway Premium Villa Plots</h3><p>146 sq yards onwards, near Microsoft and Amazon data centres, Polepally Pharma SEZ and upcoming RRR connectivity.</p><div class="property-meta"><span>146 sq yards onwards</span><span>Near Pharma SEZ</span><span>RRR connectivity</span></div><div class="property-bottom"><span class="price">₹10 Lakhs</span><a class="enquire" href="https://wa.me/919642526425?text=Hello%20HRC%2C%20I%20want%20details%20about%20Bangalore%20Highway%20Premium%20Villa%20Plots.">Enquire ↗</a></div></div></article>
+<div class="no-results" id="noResults">No matching properties found. Try another filter or contact HRC.</div>
+</div>
+<p class="disclaimer">Disclaimer: The property details, availability, approvals, handover timelines and prices shown are indicative information supplied for this website. Verify all documents, approvals, title, measurements, costs and current availability independently with the relevant parties before making a decision. Prices and offers may change. Loan eligibility and sanction are solely at the lender's discretion.</p>
+</div></section>
+
+<section class="section" id="services"></section><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">WHAT WE DO</div><h2>Real estate, made clearer<span style="color:var(--accent)">.</span></h2></div><p>One connected space to discover opportunities, present properties and build meaningful real-estate relationships.</p></div>
+<div class="categories"><div class="category reveal"><span>01</span><h3>Buy & Sell</h3><p>Discover suitable opportunities and connect with interested buyers and sellers.</p></div><div class="category reveal"><span>02</span><h3>Rent & Lease</h3><p>Explore residential and commercial rental opportunities with guided enquiries.</p></div><div class="category reveal"><span>03</span><h3>Property Management</h3><p>Support for property presentation, coordination and ongoing management needs.</p></div><div class="category reveal"><span>04</span><h3>Construction Advisory</h3><p>Guidance to help you understand project requirements and next steps.</p></div></div></div></section>
+
+<section class="section" id="about"><div class="wrap about-grid"><div class="about-image reveal float-slow"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Minimal contemporary architecture"></div><div class="about-copy reveal"><div class="eyebrow">ABOUT HRC</div><h2>Not just real estate content. <em style="color:var(--accent)">A space for business-minded individuals.</em></h2><p>Hyderabad Real Estate Club is a property discovery and real-estate networking space built around three ideas: Acquire, Sell and Market. We help bring visibility to homes, apartments, plots and commercial land across Hyderabad, connecting property opportunities with the right audience.</p><p>Our focus is clarity, useful property information and meaningful connections — not noise. Connect with HRC to discuss a property, share an opportunity or explore ways to market your listing.</p><div class="principles"><div><b>Clarity over noise</b><small>Useful information. Clear next steps.</small></div><div><b>Access with intent</b><small>Connections built around opportunity.</small></div><div><b>The long view</b><small>Think beyond the immediate transaction.</small></div></div><div style="margin-top:28px"><a class="btn" href="https://wa.me/919642526425?text=Hello%20HRC%2C%20I%20would%20like%20to%20connect.">Connect with HRC ↗</a></div></div></div></section>
+
+<section class="section" id="locations"></section><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">EXPLORE HYDERABAD</div><h2>Locations with opportunity<span style="color:var(--accent)">.</span></h2></div><p>Explore established business districts and emerging residential corridors across the city. Ask HRC about opportunities in your preferred location.</p></div><div class="locations">
+<a class="location-card reveal" href="https://wa.me/919642526425?text=Hello%20HRC%2C%20show%20me%20properties%20in%20Gachibowli."><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="Modern city skyline"><div><small>WEST HYDERABAD</small><h3>Gachibowli</h3></div></a>
+<a class="location-card reveal" href="https://wa.me/919642526425?text=Hello%20HRC%2C%20show%20me%20properties%20in%20Kokapet."><img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=80" alt="Modern architecture"><div><small>GROWTH CORRIDOR</small><h3>Kokapet</h3></div></a>
+<a class="location-card reveal" href="https://wa.me/919642526425?text=Hello%20HRC%2C%20show%20me%20properties%20in%20HITEC%20City."><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="Modern commercial workspace"><div><small>BUSINESS DISTRICT</small><h3>HITEC City</h3></div></a>
+</div><p class="disclaimer">Also explore Adibatla, Mansanpalle, Shankarpally, Shamshabad, Kondapur, Tellapur, Financial District and South Hyderabad. Location imagery is illustrative.</p></div></section>
+
+<section class="section"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">A BETTER PROPERTY JOURNEY</div><h2>From discovery to decision<span style="color:var(--accent)">.</span></h2></div><p>Ask our team about property information, site visits, listing opportunities and the next steps for your requirements.</p></div><div class="categories"><div class="category reveal"><span>01</span><h3>Discover</h3><p>Tell us your budget, property type and preferred Hyderabad location.</p></div><div class="category reveal"><span>02</span><h3>Connect</h3><p>Send an enquiry to discuss the listing and request additional information.</p></div><div class="category reveal"><span>03</span><h3>Visit</h3><p>Coordinate a site visit and verify property details with the relevant parties.</p></div><div class="category reveal"><span>04</span><h3>Move forward</h3><p>Make an informed decision after independent checks and due diligence.</p></div></div></div></section>
+
+<section class="contact-band" id="contact"><div class="wrap contact-inner"><div><div class="eyebrow" style="color:#d3ad7e">YOUR NEXT MOVE STARTS HERE</div><h2>Have a property in mind?<br>Let's talk.</h2><p>Hyderabad, Telangana, India · +91 96425 26425</p></div><a class="btn" href="https://wa.me/919642526425?text=Hello%20HRC%2C%20I%20would%20like%20to%20discuss%20a%20property.">Chat on WhatsApp ↗</a></div></section>
+
+<section class="section" id="faqs"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">NEED TO KNOW</div><h2>Frequently asked questions<span style="color:var(--accent)">.</span></h2></div><p>Some quick answers about property enquiries and connecting with Hyderabad Real Estate Club.</p></div><div class="faq-list">
+<div class="faq"><button>What types of properties can I enquire about?<span>＋</span></button><div class="faq-answer">You can enquire about apartments, villas, open plots, independent houses and commercial properties across Hyderabad.</div></div>
+<div class="faq"><button>How do I enquire about a property?<span>＋</span></button><div class="faq-answer">Use the Enquire link on a property card or contact HRC through WhatsApp at +91 96425 26425. The link opens a pre-filled message for the selected property.</div></div>
+<div class="faq"><button>Can I schedule a site visit?<span>＋</span></button><div class="faq-answer">Yes. Contact HRC on WhatsApp and mention the property you want to visit. The team can discuss coordination and availability.</div></div>
+<div class="faq"><button>Are all property listings verified?<span>＋</span></button><div class="faq-answer">Do not treat website content alone as verification. Independently check title, ownership, approvals, encumbrances, measurements, access, costs and current availability with qualified professionals and relevant authorities before proceeding.</div></div>
+<div class="faq"><button>Why is a price not shown on some properties?<span>＋</span></button><div class="faq-answer">Some opportunities are listed as price on request. Contact HRC for the latest indicative price and availability.</div></div>
+<div class="faq"><button>Can I list or market my property with HRC?<span>＋</span></button><div class="faq-answer">Yes. Contact HRC through WhatsApp to discuss your property, available information, images and marketing requirements.</div></div>
+<div class="faq"><button>Does HRC provide AI property recommendations or saved-property accounts?<span>＋</span></button><div class="faq-answer">This starter website does not currently include AI recommendations, user accounts or saved-property storage. Contact HRC directly to discuss your requirements.</div></div>
+</div></div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a class="brand" href="#home">
+          <span class="brand-mark">H<span>✦</span></span>
+          <span class="brand-name">HYDERABAD
+            <small>REAL ESTATE CLUB</small>
+          </span>
+        </a>
+        <p>A space to acquire, sell and market real-estate opportunities across Hyderabad. Clarity over noise. Access with intent.</p>
+        <p>Hyderabad, Telangana, India</p>
+      </div>
+
+      <div class="footer-col">
+        <b>Explore</b>
+        <a href="#home">Home</a>
+        <a href="#properties">Properties</a>
+        <a href="#locations">Locations</a>
+        <a href="#services">Services</a>
+      </div>
+
+      <div class="footer-col">
+        <b>Connect</b>
+        <a href="https://wa.me/919642526425">WhatsApp · +91 96425 26425</a>
+        <a href="https://www.instagram.com/hydrealestateclub/" target="_blank">Instagram</a>
+        <a href="https://chat.whatsapp.com/KxEdFoaAMthB1Z87CmUxHH" target="_blank">WhatsApp Community</a>
+        <a href="https://www.youtube.com/@hydrealestateclub" target="_blank">YouTube</a>
+      </div>
+
+      <div class="footer-col">
+        <b>Information</b>
+        <a href="#faqs">FAQs</a>
+        <a href="#" onclick="alert('Privacy Policy coming soon');return false">Privacy Policy</a>
+        <a href="#" onclick="alert('Terms & Conditions coming soon');return false">Terms & Conditions</a>
+        <a href="tel:+919642526425">Call HRC</a>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      <span>© <span id="year"></span> Hyderabad Real Estate Club. All rights reserved.</span>
+      <span>Website developed by Vishnu.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* Mobile navigation */
+const menu = document.getElementById('menu');
+const nav = document.getElementById('navLinks');
+
+menu.addEventListener('click', () => {
+  nav.classList.toggle('show');
+});
+
+nav.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => nav.classList.remove('show'));
+});
+
+/* Reveal animation */
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach(el => {
+  observer.observe(el);
+});
+
+/* Property search */
+document.getElementById('searchForm').addEventListener('submit', e => {
+  e.preventDefault();
+
+  const type = document.getElementById('type').value;
+  const loc = document.getElementById('location').value;
+
+  let count = 0;
+
+  document.querySelectorAll('.property-card').forEach(card => {
+    const typeOK = type === 'all' || card.dataset.type === type;
+    const locOK = loc === 'all' ||
+      card.dataset.location === loc ||
+      card.dataset.location === 'Hyderabad';
+
+    card.style.display = typeOK && locOK ? '' : 'none';
+
+    if (typeOK && locOK) count++;
+  });
+
+  document.getElementById('noResults').style.display =
+    count ? 'none' : 'block';
+
+  document.getElementById('properties').scrollIntoView({
+    behavior: 'smooth'
+  });
+});
+
+/* FAQ accordion */
+document.querySelectorAll('.faq button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.parentElement;
+    item.classList.toggle('open');
+
+    btn.querySelector('span').textContent =
+      item.classList.contains('open') ? '−' : '＋';
+  });
+});
+
+/* Current year */
+document.getElementById('year').textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
