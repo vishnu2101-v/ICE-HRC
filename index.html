@@ -879,3 +879,15 @@ document.getElementById('year').textContent =
 
 </body>
 </html>
+
+/* HRC - TEMPORARY SCROLL LAG TEST */
+
+@media (prefers-reduced-motion: no-preference) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
